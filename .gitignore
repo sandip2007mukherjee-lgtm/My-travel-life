@@ -1,0 +1,6 @@
+# Personal location data — never commit
+private-data/
+*timeline*.json
+*location-history*.json
+.env
+.DS_Store
