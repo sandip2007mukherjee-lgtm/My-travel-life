@@ -1,6 +1,5 @@
-# Personal location data — never commit
-private-data/
+# Personal Google Timeline exports and derived location datasets
+Timeline.json
 *timeline*.json
-*location-history*.json
-.env
+*journey-private*.json
 .DS_Store
