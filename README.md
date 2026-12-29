@@ -64,3 +64,11 @@ MIT License — see `LICENSE`.
 - Timeline JSON remains a local browser import; do not publish private location history.
 
 The globe and map textures load from public CDN URLs and require an internet connection.
+
+## Cinematic visual pass (reference-inspired)
+- Neon cyan / violet / amber orbital rings around the globe.
+- Fine route strokes and endpoint stop markers; recorded place names are shown when the Timeline contains a matching named visit.
+- Cinematic colour grading, CSS emissive-style bloom, layered atmospheric fog, animated rain streaks, and a reflective-floor visual treatment.
+- Earth day/night imagery plus topology bump texture and tuned specular highlights.
+
+**Rendering note:** this project uses Globe.gl's built-in Three.js globe renderer. The fog, bloom, rain and floor reflection are lightweight visual treatments, not a physically simulated volumetric renderer or true planar-reflection pass. Earth material uses the available diffuse/bump imagery and specular tuning rather than a full metallic-roughness PBR shader. This keeps the project practical for GitHub Pages and mobile browsers.
