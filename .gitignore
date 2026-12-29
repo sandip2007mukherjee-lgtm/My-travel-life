@@ -1,5 +1,8 @@
-# Personal Google Timeline exports and derived location datasets
+# Personal location data — never publish these
 Timeline.json
-*timeline*.json
-*journey-private*.json
+*Timeline*.json
+*.kml
+*.gpx
 .DS_Store
+__pycache__/
+*.pyc
