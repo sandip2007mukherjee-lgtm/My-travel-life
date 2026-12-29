@@ -1,8 +1,4 @@
-# Personal location data — never publish these
 Timeline.json
-*Timeline*.json
 *.kml
 *.gpx
-.DS_Store
 __pycache__/
-*.pyc
